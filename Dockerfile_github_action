@@ -1,7 +1,7 @@
 # Dockerfile for build up the image
 FROM node:24.22.3-alpine
 
-LABEL MAINTAINER https://github.com/Nriver/trilium-translation
+LABEL MAINTAINER="https://github.com/Nriver/trilium-translation"
 
 # 服务端不需要 Electron 二进制文件，避免下载
 ENV ELECTRON_SKIP_BINARY_DOWNLOAD=1
@@ -36,4 +36,4 @@ RUN apk add --virtual .build-dependencies \
     && rm -rf /var/log
 
 EXPOSE 8080
-CMD node /app/src/www
+CMD ["node", "/app/src/www"]
