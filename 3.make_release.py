@@ -18,7 +18,7 @@ from settings import (
 
 
 DEBUG = False
-DEBUG = True
+# DEBUG = True
 
 # 本次要打包的端（默认全部）
 # 可选值: linux / linux-server / linux-server-arm64 / windows / mac / debian
@@ -35,7 +35,7 @@ ALL_PACKAGES = [
 # 例如只测试 linux 客户端和 arm64 server:
 DEBUG_PACKAGES = [
     'linux',
-    # 'linux-server-arm64',
+    'linux-server-arm64',
 ]
 
 # DEBUG 只负责选择打包目标，不再影响是否生成最终安装包
